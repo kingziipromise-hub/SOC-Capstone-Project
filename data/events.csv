@@ -1,0 +1,11 @@
+timestamp,source,event_type,username,source_ip,destination,details,severity
+2026-12-08 08:00:00,SSH,LOGIN_FAILED,admin,192.168.1.105,server01,Invalid password,MEDIUM
+2026-12-08 08:01:12,SSH,LOGIN_FAILED,admin,192.168.1.105,server01,Invalid password,MEDIUM
+2026-12-08 08:02:20,SSH,LOGIN_FAILED,admin,192.168.1.105,server01,Invalid password,MEDIUM
+2026-12-08 08:03:45,SSH,LOGIN_FAILED,admin,192.168.1.105,server01,Invalid password,HIGH
+2026-12-08 08:05:10,SSH,LOGIN_SUCCESS,admin,192.168.1.105,server01,Successful login,HIGH
+2026-12-08 08:07:30,LINUX,PRIVILEGE_CHANGE,admin,192.168.1.105,server01,User switched to root,HIGH
+2026-12-08 08:10:00,LINUX,FILE_ACCESS,admin,192.168.1.105,server01,Accessed sensitive directory,MEDIUM
+2026-12-08 08:15:00,LINUX,SERVICE_CHANGE,admin,192.168.1.105,server01,Unexpected service started,HIGH
+2026-12-08 08:20:00,SSH,LOGIN_FAILED,test,192.168.1.110,server01,Invalid password,LOW
+2026-12-08 08:25:00,LINUX,LOGOUT,admin,192.168.1.105,server01,Session ended,LOW

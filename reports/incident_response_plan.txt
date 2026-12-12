@@ -1,0 +1,50 @@
+SOC INCIDENT RESPONSE PLAN
+
+Case ID: SOC-001
+Target: server01
+Incident Type: Suspected Account Compromise
+Priority: HIGH
+Status: UNDER INVESTIGATION
+
+1. IDENTIFICATION
+Four failed SSH login attempts were followed by
+a successful login from the same source IP.
+
+2. ANALYSIS
+The admin account subsequently switched to root.
+Sensitive directory access and unexpected service
+activity were also recorded.
+
+3. CONTAINMENT
+If this were a real confirmed incident:
+- Notify the incident response team.
+- Preserve relevant authentication and system logs.
+- Investigate the source IP and account activity.
+- Restrict suspicious access through authorized
+  security procedures.
+- Protect privileged accounts.
+
+4. ERADICATION
+- Identify unauthorized changes.
+- Remove confirmed malicious persistence.
+- Review compromised credentials.
+- Verify system integrity.
+
+5. RECOVERY
+- Restore trusted configurations.
+- Validate system services.
+- Monitor authentication activities.
+- Confirm normal operations.
+
+6. LESSONS LEARNED
+- Enforce strong passwords.
+- Implement multi-factor authentication.
+- Restrict SSH access.
+- Monitor privileged account activities.
+- Configure automated security alerts.
+
+FINAL ASSESSMENT:
+Potential unauthorized access and privilege escalation.
+Further investigation is required.
+
+Evidence Source: Simulated security event dataset.

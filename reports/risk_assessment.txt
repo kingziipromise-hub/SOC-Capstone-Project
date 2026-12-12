@@ -1,0 +1,37 @@
+SOC RISK ASSESSMENT
+Case ID: SOC-001
+
+THREAT 1:
+Repeated failed SSH logins
+Likelihood: High
+Impact: Medium
+Risk: High
+
+THREAT 2:
+Successful login after repeated failures
+Likelihood: Medium
+Impact: High
+Risk: High
+
+THREAT 3:
+Privilege escalation
+Likelihood: Medium
+Impact: Critical
+Risk: High
+
+THREAT 4:
+Unexpected service activity
+Likelihood: Medium
+Impact: High
+Risk: High
+
+OVERALL RISK:
+HIGH
+
+RECOMMENDATION:
+Immediate investigation and authorized
+containment assessment.
+
+NOTE:
+Risk ratings are preliminary analyst judgments
+based on simulated events, not confirmed compromise.

@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Raw system logs
+evidence/logs/*.log
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store

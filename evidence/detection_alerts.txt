@@ -1,0 +1,8 @@
+SOC AUTOMATED DETECTION REPORT
+
+HIGH: 4 failed logins for admin from 192.168.1.105
+HIGH: Successful login after repeated failures for admin from 192.168.1.105
+HIGH: Privilege change detected for admin at 2026-12-08 08:07:30
+HIGH: Unexpected service activity at 2026-12-08 08:15:00
+
+Total alerts: 4

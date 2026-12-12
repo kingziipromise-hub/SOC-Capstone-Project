@@ -1,0 +1,27 @@
+SOC INVESTIGATION - INITIAL FINDINGS
+
+Case ID: SOC-001
+Investigation Date: 2026-12-08
+Target: server01
+Dataset: Simulated security events
+
+Finding 1:
+Four failed SSH login attempts against admin.
+
+Finding 2:
+A successful SSH login followed the failed attempts.
+
+Finding 3:
+The same source IP, 192.168.1.105, was associated with the failed and successful logins.
+
+Finding 4:
+The admin account subsequently switched to root.
+
+Finding 5:
+Sensitive directory access and an unexpected service start were recorded.
+
+Initial Assessment:
+Potential unauthorized account access and privilege escalation.
+Further investigation is required.
+
+Evidence Type: Simulated CSV security logs.

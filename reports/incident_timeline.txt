@@ -1,0 +1,24 @@
+SOC INCIDENT TIMELINE
+Case ID: SOC-001
+Target: server01
+
+08:00 - First failed SSH login against admin.
+08:01 - Second failed SSH login.
+08:02 - Third failed SSH login.
+08:03 - Fourth failed SSH login.
+08:05 - Successful SSH login using admin.
+08:07 - Admin account switched to root.
+08:10 - Sensitive directory accessed.
+08:15 - Unexpected service started.
+08:20 - Failed login against test account from another IP.
+08:25 - Admin session ended.
+
+ANALYST OBSERVATION:
+Repeated failed authentication attempts were followed
+by successful access and privileged activity.
+
+ASSESSMENT:
+Potential unauthorized access and privilege escalation.
+
+STATUS:
+Requires further investigation.

@@ -1,0 +1,35 @@
+SOC DETECTION WORKSHEET
+Case ID: SOC-001
+
+DETECTION 1:
+Name: Repeated Failed Login
+Source IP: 192.168.1.105
+Username: admin
+Occurrences: 4
+Risk: HIGH
+Status: Suspicious
+
+DETECTION 2:
+Name: Successful Login After Failed Attempts
+Source IP: 192.168.1.105
+Username: admin
+Time: 08:05
+Risk: HIGH
+Status: Requires investigation
+
+DETECTION 3:
+Name: Privilege Escalation
+Account: admin
+Activity: Switched to root
+Time: 08:07
+Risk: HIGH
+Status: Suspicious
+
+DETECTION 4:
+Name: Unexpected Service Activity
+Time: 08:15
+Risk: HIGH
+Status: Requires investigation
+
+OVERALL ASSESSMENT:
+Potential account compromise.

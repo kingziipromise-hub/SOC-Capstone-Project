@@ -1,0 +1,119 @@
+SECURITY OPERATIONS CENTRE (SOC)
+
+FINAL INCIDENT INVESTIGATION REPORT
+
+PROJECT TITLE:
+Security Monitoring, Threat Detection and Incident Response (Mini-SOC Project)
+
+CASE ID: SOC-001
+
+TARGET: server01
+
+INVESTIGATION DATE: 08 December 2026
+
+ANALYST: Junior SOC Analyst
+
+ENVIRONMENT: Kali Linux
+
+
+1. EXECUTIVE SUMMARY
+
+This project demonstrates a basic Security Operations Centre (SOC) workflow using a simulated security event dataset. The objective was to identify suspicious activities, generate security alerts, assess risks, and document an incident response plan.
+
+The investigation identified repeated failed SSH login attempts, successful authentication, privilege changes, sensitive directory access,and unexpected service activity.
+
+A Python-based detection script was developed to identify suspicious activity patterns and generate four security alerts.
+
+
+2. PROJECT OBJECTIVES
+
+- Monitor simulated security events.
+- Identify suspicious login activities.
+- Detect possible privilege escalation.
+- Generate security alerts using Python.
+- Assess identified security risks.
+- Prepare an incident response plan.
+
+
+3. TOOLS USED
+
+- Kali Linux
+- Python 3
+- CSV event dataset
+- Linux terminal commands
+- Nano text editor
+- SHA-256 hashing utility
+
+
+4. SECURITY FINDINGS
+
+The analysis identified:
+
+- Four failed SSH login attempts for the admin account from 192.168.1.105.
+- A successful login from the same IP address.
+- A privilege change from admin to root.
+- Access to a sensitive directory.
+- Unexpected service activity.
+
+
+5. DETECTION RESULTS
+
+The Python detection script generated four alerts:
+
+1. Repeated failed SSH login attempts.
+2. Successful login after repeated failures.
+3. Privilege change detected.
+4. Unexpected service activity detected.
+
+
+6. RISK ASSESSMENT
+
+The overall preliminary risk rating was HIGH.
+
+The main concerns were repeated failed logins, suspicious successful access, privilege escalation, and unexpected service activity.
+
+
+7. INCIDENT RESPONSE
+
+An incident response plan was prepared covering:
+
+- Identification
+- Analysis
+- Containment
+- Eradication
+- Recovery
+- Lessons learned
+
+
+8. EVIDENCE COLLECTED
+
+Project evidence includes:
+
+- Simulated event dataset.
+- Initial investigation findings.
+- Automated detection alerts.
+- Incident timeline.
+- Detection worksheet.
+- Incident response plan.
+- Risk assessment.
+- SHA-256 file hashes.
+- Python detection script.
+
+
+9. LIMITATIONS
+
+The project used simulated security events rather than a live production server. Therefore, the findings demonstrate detection of suspicious patterns but do not confirm an actual security breach.
+
+The source IP and suspicious activities were not independently verified against a live system.
+
+
+10. CONCLUSION
+
+The project demonstrates how basic SOC monitoring and detection can be performed using Kali Linux, Python, and simulated security logs.
+
+It also demonstrates how security alerts can support risk assessment and incident response documentation.
+
+The exercise provides practical exposure to entry-level SOC Analyst responsibilities.
+
+
+END OF REPORT
