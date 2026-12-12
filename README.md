@@ -175,3 +175,18 @@ The following screenshots provide visual evidence of the Mini-SOC project develo
 
 ### 8. Risk Assessment
 ![Risk Assessment](evidence/screenshots/portfolio/08-risk-assessment.png)
+
+## SOC Detection Workflow
+
+The following workflow illustrates the security monitoring and investigation process implemented in this project.
+
+```mermaid
+flowchart TD
+    A["Simulated Security Events"] --> B["Python Detection Script"]
+    B --> C["Security Alerts"]
+    C --> D["Analyst Review and Investigation"]
+    D --> E["Risk Assessment"]
+    E --> F["Incident Timeline and Response Plan"]
+    F --> G["Final SOC Investigation Report"]
+```
+
