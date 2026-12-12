@@ -147,3 +147,31 @@ This project was developed strictly for educational and academic purposes. The d
 **Environment:** Kali Linux
 
 **Focus:** Cybersecurity | SOC Operations | Threat Detection | Incident Response
+
+## Project Screenshots
+
+The following screenshots provide visual evidence of the Mini-SOC project development, security event analysis, Python detection activities, and investigation documentation.
+
+### 1. Kali Linux Environment
+![Kali Linux Environment](evidence/screenshots/portfolio/01-kali-environment.png)
+
+### 2. Project Directory Structure
+![Project Structure](evidence/screenshots/portfolio/02-project-structure.png)
+
+### 3. System Monitoring
+![System Monitoring](evidence/screenshots/portfolio/03-system-monitoring.png)
+
+### 4. Security Event Log Analysis
+![Event Log Analysis](evidence/screenshots/portfolio/04-event-log-analysis.png)
+
+### 5. Python Detection
+![Python Detection](evidence/screenshots/portfolio/05-python-detection.png)
+
+### 6. SOC Investigation
+![SOC Investigation](evidence/screenshots/portfolio/06-soc-investigation.png)
+
+### 7. Investigation Report
+![Investigation Report](evidence/screenshots/portfolio/07-investigation-report.png)
+
+### 8. Risk Assessment
+![Risk Assessment](evidence/screenshots/portfolio/08-risk-assessment.png)
